@@ -41,6 +41,7 @@
     height: fit-content;
     width: auto;
     justify-content: space-between;
+    font-family: Futura, "Century Gothic", sans-serif;
     header {
       display: flex;
       flex-direction: column;
@@ -57,6 +58,8 @@
         font-size: var(--district-heading);
         font-weight: bold;
         margin: var(--xs) 0;
+        font-weight: 900;
+        letter-spacing: -1.5px;
       }
       .backto-articles {
         transition: ease-in;
