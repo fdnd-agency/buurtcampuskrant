@@ -35,7 +35,7 @@
   section{
     margin: 0;
     padding: var(--s) var(--m);
-    color: white;
+    color: var(--color-white);
     display: flex;
     align-items: center;
     height: fit-content;
@@ -73,7 +73,7 @@
           right: var(--s);
           bottom:-2px;
           height: 5px;
-          background-color: white;
+          background-color: var(--color-white);
           transform: scaleX(0);
           transform-origin: left;
           transition: transform 300ms ease-in-out;
@@ -93,7 +93,7 @@
       height: fit-content;
       .district-name {
          font-weight: bolder;
-         border: 1px solid white;
+         border: 1px solid var(--color-white);
          border-radius: 24px;
          padding: var(--xs) var(--s);
 
@@ -103,14 +103,14 @@
           color 300ms ease-in-out,
           transform 300ms ease-in-out;
          &:hover {
-          background-color: white;
+          background-color: var(--color-white);
           color: var(--district-colour);
           transform: translateY(-5px);
         }
 
         /* Keep keyboard navigation visually accessible. */
         &:focus-visible {
-          background-color: white;
+          background-color: var(--color-white);
           color: var(--district-colour);
           outline-offset: 4px;
         }
@@ -121,7 +121,7 @@
     }
     a {
       text-decoration: none;
-      color: white;
+      color: var(--color-white);
       margin: var(--xs) 0;
     }
   }
