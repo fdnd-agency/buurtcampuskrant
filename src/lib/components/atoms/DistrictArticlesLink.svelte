@@ -1,0 +1,34 @@
+<script>
+  let { name, slug } = $props();
+</script>
+
+<a href="/{slug}" class="backto-articles">
+  ← Alle verhalen uit {name}
+</a>
+
+<style>
+  .backto-articles {
+    padding: 0 0 var(--xs) 0;
+    overflow: hidden;
+    color: var(--color-white);
+    font-weight: bolder;
+    transition: ease-in;
+  
+    /* Animate the underline from left to right. */
+    &::after {
+      content: "";
+      position: absolute;
+      left: var(--s);
+      right: var(--s);
+      bottom: -2px;
+      height: 5px;
+      background-color: var(--color-white);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 300ms ease-in-out;
+    }
+    &:hover::after {
+      transform: scaleX(1.5);
+    }
+  }
+</style>

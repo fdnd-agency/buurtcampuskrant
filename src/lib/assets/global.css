@@ -51,3 +51,8 @@ body {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+a {
+  text-decoration: none;
+  margin: var(--xs) 0;
+}
