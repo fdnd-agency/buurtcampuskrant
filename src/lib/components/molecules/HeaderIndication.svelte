@@ -15,7 +15,7 @@
     flex-direction: column;
     align-items: start;
     justify-content: center;
-    text-align: center;
+    text-align: left;
     width: fit-content;
     height: fit-content;
   }

@@ -11,8 +11,10 @@
     padding: 0 0 var(--xs) 0;
     overflow: hidden;
     color: var(--color-white);
-    font-weight: bolder;
+    font-weight: bold;
     transition: ease-in;
+    font-size: clamp(var(--font-size-small), 2vw, var(--font-size-normal));
+    left: 0;
   
     /* Animate the underline from left to right. */
     &::after {
