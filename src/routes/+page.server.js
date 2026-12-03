@@ -14,3 +14,4 @@
 //   const { data } = await res.json();
 //   return { stories: data, districts: DISTRICTS };
 // }
+export const ssr = false;
