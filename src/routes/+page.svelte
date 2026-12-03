@@ -1,4 +1,12 @@
 <script>
+  import {
+    FirstEscape,
+    NewWorld,
+    Hallucination,
+    SleepParalysis,
+    NoControl,
+    EscapeImage
+  } from "$lib";
   /* ============================================================
      1. IMPORTS
      - onMount: runs code once the page exists in the browser
@@ -247,22 +255,22 @@
        or by swapping the <div class="image"> for an <img>. -->
   <section class="gallery">
     <div class="gallery-item item-large">
-      <div class="image image-one"></div>
+      <EscapeImage src={NewWorld} alt="Describe the image here" class="image image-one"/>
       <p>01 — DREAM</p>
     </div>
 
     <div class="gallery-item item-small">
-      <div class="image image-two"></div>
+      <EscapeImage src={Hallucination} alt="Describe the image here" class="image image-two"/>
       <p>02 — DRIFT</p>
     </div>
 
     <div class="gallery-item item-medium">
-      <div class="image image-three"></div>
+      <EscapeImage src={SleepParalysis} alt="Describe the image here"  class="image image-three"/>
       <p>03 — ELSEWHERE</p>
     </div>
 
     <div class="gallery-item item-large">
-      <div class="image image-four"></div>
+      <EscapeImage src{NoControl} alt="No control over y" class="image image-four"/>
       <p>04 — LOST</p>
     </div>
   </section>
@@ -394,16 +402,8 @@
     align-self: center;
   }
 
-  /* The filter line below connects the images to the liquid SVG filter */
-  .image {
-    width: 100%;
-    aspect-ratio: 1 / 1.2;
-    background: #ccc;
-    filter: url(#liquid);
-  }
-
   /* Placeholder colors. Change the hex colors for your own palette. */
-  .image-one {
+  /* .image-one {
     background: linear-gradient(135deg, #d9d4c8 0%, #7d8174 45%, #252725 100%);
   }
 
@@ -417,7 +417,7 @@
 
   .image-four {
     background: linear-gradient(120deg, #c4c0d0 0%, #756c8c 50%, #28262f 100%);
-  }
+  } */
 
   /* ============================================================
      ENDING
