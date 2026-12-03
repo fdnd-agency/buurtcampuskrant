@@ -1,4 +1,4 @@
-<script>
+<!-- <script>
   import favicon from '$lib/assets/favicon.svg';
   
   // import global from '$lib/assets/global.css';
@@ -11,7 +11,4 @@
 
 
 
-{@render children()}
-
-
-
+{@render children()} -->

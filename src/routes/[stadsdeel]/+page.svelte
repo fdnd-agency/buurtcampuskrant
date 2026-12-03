@@ -1,7 +1,6 @@
 
-<script>
+<!-- <script>
   let { data } = $props();
-</script>
+</script> -->
 
-<h1>{data.district.name}</h1>
-
+<!-- <h1>{data.district.name}</h1> -->
