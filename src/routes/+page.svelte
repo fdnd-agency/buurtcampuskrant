@@ -97,7 +97,7 @@
       // DIALS: x distance, rotation tilt, scrub delay.
       gsap.utils.toArray(".gallery-item").forEach((item, i) => {
         gsap.to(item, {
-          x: i % 2 === 0 ? 170 : -170,
+          x: i % 2 === 0 ? 200 : -200,
           rotation: i % 2 === 0 ? 6 : -6,
           scrollTrigger: {
             trigger: item,
@@ -157,7 +157,7 @@
     // The whole page slowly turns dark as you go deeper
     // DIALS: the two colors, and scrub: 3 (higher = slower fade)
     gsap.to("body", {
-      backgroundColor: "#1a1a1f",
+      // backgroundColor: "#1a1a1f",
       color: "#f1eee8",
       scrollTrigger: {
         trigger: ".gallery",

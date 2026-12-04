@@ -55,7 +55,7 @@
     float fbm(vec2 p) {
       float v = 0.0;
       float a = 0.5;
-      for (int i = 0; i < 8; i++) { //fine detail or blurry
+      for (int i = 0; i < 4; i++) { //fine detail or blurry (the higher, more noise, the lower, less noise)
         v += a * noise(p);
         p *= 2.0;
         a *= 0.5;
@@ -159,7 +159,7 @@
     /* ----- SETUP: renderer, scene, camera ----- */
     const renderer = new THREE.WebGLRenderer({ canvas, antialias: false });
     // pixel ratio capped at 1.5 so it stays fast on high-resolution screens
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
+    renderer.setPixelRatio(window.innerWidth < 700 ? 0.5 : 0.75);
     renderer.setSize(window.innerWidth, window.innerHeight);
 
     const scene = new THREE.Scene();
