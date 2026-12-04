@@ -22,14 +22,28 @@
 <style>
   nav {
     display: flex;
-    flex-direction: row;
+    flex-wrap: wrap;               /* pills move to the next line if there's no room */
     align-items: center;
-    align-self: flex-end;
     gap: var(--s);
     width: fit-content;
     height: fit-content;
+    margin-top: var(--s);          /* space between header and nav when stacked */
+
     img {
       margin: var(--xs) 0;
+      width: clamp(80px, 20vw, 150px);
+      height: auto;
+    }
+
+    @media (min-width: 768px) {
+      flex-wrap: nowrap;
+      align-self: flex-end;        /* only needed when the section is a row */
+      margin-top: 0;
+
+      img {
+        width: 150px;              /* back to full size on desktop */
+        align-self: flex-end;
+      }
     }
   }
 </style>

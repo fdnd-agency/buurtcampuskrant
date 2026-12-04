@@ -5,7 +5,7 @@
 </script>
 
 <!-- Use the district colour as the section background. -->
-<section style:background="{district.colour}">
+<section style:background="{district.colour}" style:--button-colour="{district.colour}">
   <HeaderIndication
     name={district.name}
     slug={district.slug}
