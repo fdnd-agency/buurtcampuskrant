@@ -5,7 +5,8 @@
     Hallucination,
     SleepParalysis,
     NoControl,
-    EscapeImage
+    EscapeImage,
+    LiquidBackground,
   } from "$lib";
   /* ============================================================
      1. IMPORTS
@@ -66,44 +67,6 @@
     // Must be called once before using ScrollTrigger
     gsap.registerPlugin(ScrollTrigger);
 
-    /* ----- 3b. MOUSE REPEL (ending letters flee from the cursor) -----
-       Every time the mouse moves, each letter checks its distance to
-       the mouse. If it is close enough, it gets pushed away.
-       DIALS:
-       - radius: size of the mouse's "force field" (bigger = more letters react)
-       - push: how far letters get thrown (bigger = more violent)
-       - the "* 40" in rotation: how much letters spin
-       - duration: how slowly they float away (try 3 for dreamier)
-       - "+=" means "add to where it already is", so letters keep
-         drifting further and never come back. Remove "+=" and use
-         plain numbers if you want them to return. */
-    const endLetters = gsap.utils.toArray(".e-letter");
-    const radius = 250;
-    const push = 220;
-
-    function onMove(e) {
-      endLetters.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        // distance from the mouse to the middle of this letter
-        const dx = r.left + r.width / 2 - e.clientX;
-        const dy = r.top + r.height / 2 - e.clientY;
-        const dist = Math.hypot(dx, dy) || 1;
-
-        if (dist < radius) {
-          // closer to the mouse = pushed harder
-          const power = (1 - dist / radius) * push;
-          gsap.to(el, {
-            x: `+=${(dx / dist) * power}`,
-            y: `+=${(dy / dist) * power}`,
-            rotation: `+=${(Math.random() - 0.5) * 40}`,
-            duration: 1.2,
-            ease: "power3.out",
-            overwrite: "auto",
-          });
-        }
-      });
-    }
-
     window.addEventListener("pointermove", onMove);
 
     /* ----- 3c. SCROLL ANIMATIONS (grouped so they can be cleaned up) -----
@@ -134,7 +97,7 @@
       // DIALS: x distance, rotation tilt, scrub delay.
       gsap.utils.toArray(".gallery-item").forEach((item, i) => {
         gsap.to(item, {
-          x: i % 2 === 0 ? 200 : -200,
+          x: i % 2 === 0 ? 170 : -170,
           rotation: i % 2 === 0 ? 6 : -6,
           scrollTrigger: {
             trigger: item,
@@ -148,10 +111,11 @@
       // LIQUID EFFECT: the SVG filter (see markup) melts the images
       // #disp scale: how strongly images warp (40 = subtle, 400 = chaos)
       gsap.to("#disp", {
-        attr: { scale: 150 },
+        attr: { scale: 70 },
         scrollTrigger: {
           trigger: ".gallery",
-          start: "top 80%",
+          // start: "top 80%",
+          start: "25% center", // decide when the effect starts
           end: "bottom bottom",
           scrub: true,
         },
@@ -163,7 +127,8 @@
         attr: { baseFrequency: "0.02 0.06" },
         scrollTrigger: {
           trigger: ".gallery",
-          start: "top 80%",
+          // start: "top 80%",
+          start: "25% center", // decide when the effect starts
           end: "bottom bottom",
           scrub: true,
         },
@@ -202,6 +167,44 @@
       },
     });
 
+    /* ----- 3b. MOUSE REPEL (ending letters flee from the cursor) -----
+       Every time the mouse moves, each letter checks its distance to
+       the mouse. If it is close enough, it gets pushed away.
+       DIALS:
+       - radius: size of the mouse's "force field" (bigger = more letters react)
+       - push: how far letters get thrown (bigger = more violent)
+       - the "* 40" in rotation: how much letters spin
+       - duration: how slowly they float away (try 3 for dreamier)
+       - "+=" means "add to where it already is", so letters keep
+         drifting further and never come back. Remove "+=" and use
+         plain numbers if you want them to return. */
+    const endLetters = gsap.utils.toArray(".e-letter");
+    const radius = 250;
+    const push = 220;
+
+    function onMove(e) {
+      endLetters.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        // distance from the mouse to the middle of this letter
+        const dx = r.left + r.width / 2 - e.clientX;
+        const dy = r.top + r.height / 2 - e.clientY;
+        const dist = Math.hypot(dx, dy) || 1;
+
+        if (dist < radius) {
+          // closer to the mouse = pushed harder
+          const power = (1 - dist / radius) * push;
+          gsap.to(el, {
+            x: `+=${(dx / dist) * power}`,
+            y: `+=${(dy / dist) * power}`,
+            rotation: `+=${(Math.random() - 0.5) * 40}`,
+            duration: 1.2,
+            ease: "power3.out",
+            overwrite: "auto",
+          });
+        }
+      });
+    }
+
     /* ----- 3e. CLEANUP -----
        Runs when you leave the page. Removes the mouse listener and
        undoes the animations so nothing keeps running in the background. */
@@ -216,6 +219,8 @@
   <title>Escape</title>
   <meta name="description" content="A small experimental space." />
 </svelte:head>
+
+<LiquidBackground />
 
 <main>
   <!-- LIQUID FILTER (invisible, 0x0 size)
@@ -255,22 +260,38 @@
        or by swapping the <div class="image"> for an <img>. -->
   <section class="gallery">
     <div class="gallery-item item-large">
-      <EscapeImage src={NewWorld} alt="Describe the image here" class="image image-one"/>
+      <EscapeImage
+        src={NewWorld}
+        alt="Describe the image here"
+        class="image image-one"
+      />
       <p>01 — DREAM</p>
     </div>
 
     <div class="gallery-item item-small">
-      <EscapeImage src={Hallucination} alt="Describe the image here" class="image image-two"/>
+      <EscapeImage
+        src={Hallucination}
+        alt="Describe the image here"
+        class="image image-two"
+      />
       <p>02 — DRIFT</p>
     </div>
 
     <div class="gallery-item item-medium">
-      <EscapeImage src={SleepParalysis} alt="Describe the image here"  class="image image-three"/>
+      <EscapeImage
+        src={SleepParalysis}
+        alt="Describe the image here"
+        class="image image-three"
+      />
       <p>03 — ELSEWHERE</p>
     </div>
 
     <div class="gallery-item item-large">
-      <EscapeImage src{NoControl} alt="No control over y" class="image image-four"/>
+      <EscapeImage
+        src={NoControl}
+        alt="No control over y"
+        class="image image-four"
+      />
       <p>04 — LOST</p>
     </div>
   </section>
@@ -402,22 +423,9 @@
     align-self: center;
   }
 
-  /* Placeholder colors. Change the hex colors for your own palette. */
-  /* .image-one {
-    background: linear-gradient(135deg, #d9d4c8 0%, #7d8174 45%, #252725 100%);
+  :global(.image) {
+    filter: url(#liquid);
   }
-
-  .image-two {
-    background: linear-gradient(160deg, #b7c8c0 0%, #687c79 50%, #273b3a 100%);
-  }
-
-  .image-three {
-    background: linear-gradient(45deg, #d8c6b8 0%, #9d7165 50%, #382c2b 100%);
-  }
-
-  .image-four {
-    background: linear-gradient(120deg, #c4c0d0 0%, #756c8c 50%, #28262f 100%);
-  } */
 
   /* ============================================================
      ENDING
