@@ -263,7 +263,6 @@
       <EscapeImage
         src={NewWorld}
         alt="Describe the image here"
-        class="image image-one"
       />
       <p>01 — DREAM</p>
     </div>
@@ -272,7 +271,6 @@
       <EscapeImage
         src={Hallucination}
         alt="Describe the image here"
-        class="image image-two"
       />
       <p>02 — DRIFT</p>
     </div>
@@ -281,7 +279,6 @@
       <EscapeImage
         src={SleepParalysis}
         alt="Describe the image here"
-        class="image image-three"
       />
       <p>03 — ELSEWHERE</p>
     </div>
@@ -289,8 +286,7 @@
     <div class="gallery-item item-large">
       <EscapeImage
         src={NoControl}
-        alt="No control over y"
-        class="image image-four"
+        alt="No control over yourself"
       />
       <p>04 — LOST</p>
     </div>
