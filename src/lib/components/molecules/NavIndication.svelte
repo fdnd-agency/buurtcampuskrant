@@ -1,14 +1,23 @@
 <script>
-  import { DistrictLinks, Moestuin } from "$lib";
-
-  let { colour } = $props();
+  import { Moestuin } from "$lib";
+  import { DISTRICTS } from "$lib/districts";
+  import { Button } from "$lib";
+  
+  let { name, slug } = $props();
 </script>
 
-<!-- Navigation links to the other districts. -->
-<nav aria-label="Andere stadsdelen" style:--district-colour={colour}>
-  <DistrictLinks />
-  <img alt="moestuin tekening" src={Moestuin} width="150" height="150" />
-</nav>
+<div class="district-navigation">
+  <!-- Navigation links to the other districts. -->
+  <nav
+    class="district-menu"
+    aria-label="andere-stadsdelen"
+  >
+    {#each DISTRICTS as district}
+        <Button href="/{district.slug}" text={district.name} classes="btn-pill"></Button>
+    {/each}
+    <img alt="moestuin tekening" src={Moestuin} width="150" height="150" />
+  </nav>
+</div>
 
 <style>
   nav {

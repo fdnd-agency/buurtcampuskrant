@@ -3,9 +3,7 @@
 export { default as Moestuin } from './assets/moestuin.png';
 
 // ATOMS
-export { default as DistrictIndication } from './components/atoms/DistrictIndicator.svelte';
-export { default as DistrictArticlesLink } from './components/atoms/DistrictArticlesLink.svelte';
-export { default as DistrictLinks } from './components/atoms/DistrictsLinks.svelte';
+export { default as Button } from './components/atoms/Button.svelte';
 
 // MOLECULES
 export { default as HeaderIndication } from './components/molecules/HeaderIndication.svelte';

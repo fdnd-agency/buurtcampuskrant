@@ -5,13 +5,13 @@
 </script>
 
 <!-- Use the district colour as the section background. -->
-<!-- Apply the district colour to the background. -->
-<section style:background-color={district.colour}>
+<section style:background="{district.colour}">
   <HeaderIndication
     name={district.name}
     slug={district.slug}
   />
-  <NavIndication color={district.colour}/>
+  <NavIndication name={district.name}
+    slug={district.slug} color={district.colour} />
 </section>
 
 <style>
@@ -19,11 +19,14 @@
     margin: 0;
     padding: var(--s) var(--m);
     color: var(--color-white);
-    display: flex;
-    align-items: center;
     height: fit-content;
     width: auto;
-    justify-content: space-between;
     font-family: Futura, "Century Gothic", sans-serif;
+
+    @media (min-width: 768px) {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
   }
 </style>
