@@ -24,11 +24,14 @@
     transition:
       background 0.2s,
       color 0.2s;
-  }
 
-  .btn-pill:hover,
-  .btn-pill:focus-visible {
-    background: var(--color-white); /* hover: white background */
-    color: var(--button-colour); /* hover: district colour text */
+    &:hover {
+      background: var(--color-white); /* hover: white background */
+      color: var(--button-colour); /* hover: district colour text */
+    }
+    &:focus-visible {
+      outline: 3px solid orange;
+      outline-offset: 3px;
+    }
   }
 </style>
