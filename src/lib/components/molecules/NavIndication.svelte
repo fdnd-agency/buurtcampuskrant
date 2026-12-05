@@ -39,11 +39,6 @@
       flex-wrap: nowrap;
       align-self: flex-end;        /* only needed when the section is a row */
       margin-top: 0;
-
-      img {
-        width: 150px;              /* back to full size on desktop */
-        align-self: flex-end;
-      }
     }
   }
 </style>
