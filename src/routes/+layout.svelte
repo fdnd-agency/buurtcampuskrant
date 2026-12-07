@@ -1,7 +1,8 @@
 <script>
   import favicon from '$lib/assets/favicon.svg';
-  import Navbar from '$lib/components/Navbar.svelte';
-  // import global from '$lib/assets/global.css';
+  import Header from '$lib/components/organisms/Header.svelte';
+  import '$lib/assets/global.css';
+
   let { children } = $props();
 </script>
 
@@ -9,9 +10,5 @@
   <link rel="icon" href={favicon} />
 </svelte:head>
 
-<Navbar />
-
+<Header />
 {@render children()}
-
-
-
