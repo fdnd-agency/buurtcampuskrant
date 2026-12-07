@@ -20,12 +20,10 @@
   --font-size-small: 1rem;
 }
 
-
 body {
   margin: 0;
   container: page / inline-size;
 }
-
 
 .pill {
   border: 2px solid var(--color-navy);

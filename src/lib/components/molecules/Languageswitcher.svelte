@@ -1,15 +1,11 @@
-<script>
-  import NavLink from '$lib/components/atoms/NavLink.svelte';
-</script>
-
 <details class="language">
   <summary class="pill">
     <span class="visually-hidden">Taal: </span>NL
     <span class="arrow" aria-hidden="true">↓</span>
   </summary>
   <ul>
-    <li><NavLink href="?lang=nl" hreflang="nl" lang="nl" aria-current="true">Nederlands</NavLink></li>
-    <li><NavLink href="?lang=en" hreflang="en" lang="en">English</NavLink></li>
+    <li><a href="?lang=nl" hreflang="nl" lang="nl" aria-current="true">Nederlands</a></li>
+    <li><a href="?lang=en" hreflang="en" lang="en">English</a></li>
   </ul>
 </details>
 
@@ -60,25 +56,23 @@
       border-radius: 1rem;
       background-color: var(--color-sand);
     }
-  }
 
-  /* NavLink is een los component, dus :global() om de <a> erin te stylen */
-  .language :global(a) {
-    display: block;
-    padding: 0.25rem 0.75rem;
-    border-radius: 0.5rem;
-    white-space: nowrap;
-  }
+    a {
+      display: block;
+      padding: 0.25rem 0.75rem;
+      border-radius: 0.5rem;
+      color: inherit;
+      text-decoration: none;
+      white-space: nowrap;
 
-  /* Hover: lichte achtergrond, alleen op opties die niet actief zijn */
-  .language :global(a:not([aria-current]):hover) {
-    background-color: hsl(var(--hue-navy), 34%, 30%, 0.1);
-  }
+      &:not([aria-current]):hover {
+        background-color: hsl(var(--hue-navy), 34%, 30%, 0.1);
+      }
 
-  /* Actief: navy vlak, geen oranje lijn van NavLink */
-  .language :global(a[aria-current]) {
-    background-color: var(--color-navy);
-    color: var(--color-sand);
-    text-decoration: none;
+      &[aria-current] {
+        background-color: var(--color-navy);
+        color: var(--color-sand);
+      }
+    }
   }
 </style>

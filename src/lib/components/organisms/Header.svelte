@@ -1,15 +1,12 @@
-
 <script>
   import Logo from '$lib/components/atoms/Logo.svelte';
-  import MainNav from '$lib/components/molecules/MainNav.svelte';
-  import SearchField from '$lib/components/molecules/SearchField.svelte';
-  import LanguageSwitcher from '$lib/components/molecules/LanguageSwitcher.svelte';
+  import MainNav from '$lib/components/molecules/Main.svelte';
+  import LanguageSwitcher from '$lib/components/molecules/Language.svelte';
 </script>
 
 <header class="site-header">
   <Logo />
   <MainNav />
-  <SearchField />
   <LanguageSwitcher />
 </header>
 
@@ -26,6 +23,11 @@
 
     @container page (min-width: 60rem) {
       flex-wrap: nowrap;
+      gap: 1.5rem;
+      padding: 1rem 1.5rem;
+    }
+
+    @container page (min-width: 75rem) {
       gap: 2.5rem;
       padding: 1.5rem 2.5rem;
     }

@@ -2,7 +2,8 @@
   import { page } from '$app/state';
   import { afterNavigate } from '$app/navigation';
   import { DISTRICTS } from '$lib/districts';
-  import NavLink from '$lib/components/atoms/NavLink.svelte';
+  import NavLink from '$lib/components/atoms/Link.svelte';
+  import SearchField from '$lib/components/molecules/SearchField.svelte';
 
   let nav;
 
@@ -28,6 +29,7 @@
     {/each}
     <li><NavLink href="/archief" current={isCurrent('/archief')}>Archief</NavLink></li>
   </ul>
+  <SearchField />
 </nav>
 
 <style>
@@ -50,20 +52,38 @@
     margin: 0;
     padding: 4rem 2rem 2rem;
     border: none;
+    inline-size: min(100%, 24rem);
     min-block-size: 100dvh;
     background-color: var(--color-sand);
     color: var(--color-navy);
 
-    /* Popover gedraagt zich op desktop als gewone nav */
+    &:popover-open {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    /* Popover gedraagt zich vanaf tablet als gewone nav */
     @container page (min-width: 60rem) {
       &,
       &:not(:popover-open) {
-        display: block;
+        display: flex;
+        flex: 1;
+        align-items: center;
+        gap: 1.5rem;
         position: static;
         overflow: visible;
+        inline-size: auto;
         min-block-size: auto;
         padding: 0;
         background: none;
+      }
+    }
+
+    @container page (min-width: 75rem) {
+      &,
+      &:not(:popover-open) {
+        gap: 2.5rem;
       }
     }
 
@@ -81,6 +101,10 @@
 
       @container page (min-width: 60rem) {
         flex-direction: row;
+        gap: 1.5rem;
+      }
+
+      @container page (min-width: 75rem) {
         gap: 2.5rem;
       }
     }
@@ -90,6 +114,7 @@
   .main-nav :global(a) {
     font-size: var(--font-size-large);
     font-weight: 700;
+    white-space: nowrap;
 
     @container page (min-width: 60rem) {
       font-size: var(--font-size-small);

@@ -16,7 +16,7 @@
       block-size: 2.5rem;
       inline-size: auto;
 
-      @container page (min-width: 60rem) {
+      @container page (min-width: 75rem) {
         block-size: 3.5rem;
       }
     }
