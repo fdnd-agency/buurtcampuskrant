@@ -1,6 +1,6 @@
 // place files you want to import through the `$lib` alias in this folder.
 // ASSETS
-export { default as Moestuin } from './assets/moestuin.png';
+export { default as Moestuin } from './assets/moestuin.svg';
 
 // ATOMS
 export { default as Button } from './components/atoms/Button.svelte';
