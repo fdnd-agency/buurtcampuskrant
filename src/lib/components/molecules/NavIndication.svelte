@@ -29,11 +29,11 @@
     ); /* space between header and nav when stacked */
 
     img {
-    margin: var(--spacing-xs) 0;
-    width: clamp(80px, 20vw, 150px);
-    height: auto;
-    display: block;
-  }
+      margin: var(--spacing-xs) 0;
+      width: clamp(80px, 20vw, 150px);
+      height: auto;
+      display: block;
+    }
 
     @media (min-width: 768px) {
       flex-wrap: nowrap;

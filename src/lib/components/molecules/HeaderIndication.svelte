@@ -19,11 +19,13 @@
     text-align: left;
     width: fit-content;
     height: fit-content;
+
     p {
       margin: var(--spacing-xs) 0;
       font-size: clamp(var(--font-size-normal), 2vw, var(--font-size-large));
       font-style: normal;
     }
+
     span {
       font-size: clamp(1.25rem, 4vw, var(--district-heading));
       font-weight: bold;
@@ -31,6 +33,7 @@
       font-weight: 900;
       letter-spacing: -1.5px;
     }
+
     .backto-articles {
       padding: 0 0 var(--spacing-xs) 0;
       overflow: hidden;
@@ -53,9 +56,11 @@
         transform-origin: left;
         transition: transform 300ms ease-in-out;
       }
+
       &:hover::after {
         transform: scaleX(1.5);
       }
+      
       &:focus-visible {
         outline: 3px solid orange;
         outline-offset: 3px;
