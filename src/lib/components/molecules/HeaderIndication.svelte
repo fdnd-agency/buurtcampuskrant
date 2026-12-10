@@ -3,8 +3,10 @@
 </script>
 
 <div>
-  <p>Je leest een verhaal uit</p>
-  <span>{name}</span>
+  <h2>
+    <span class="intro">Je leest een verhaal uit</span>
+    <span class="district-name">{name}</span>
+  </h2>
   <a href="/{slug}" class="backto-articles">
     ← Alle verhalen uit {name}
   </a>
@@ -20,15 +22,20 @@
     width: fit-content;
     height: fit-content;
 
-    p {
+    h2 {
+      margin: 0;
+    }
+
+    .intro {
+      display: block;
       margin: var(--spacing-xs) 0;
       font-size: clamp(var(--font-size-normal), 2vw, var(--font-size-large));
       font-style: normal;
     }
 
-    span {
+    .district-name {
+      display: block;
       font-size: clamp(1.25rem, 4vw, var(--district-heading));
-      font-weight: bold;
       margin: var(--spacing-xs) 0;
       font-weight: 900;
       letter-spacing: -1.5px;
