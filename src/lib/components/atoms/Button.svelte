@@ -10,10 +10,10 @@
   a {
     border-radius: 24px;
   }
-  
+
   .btn-large {
     background: orange;
-    padding: 1em;
+    padding: var(--spacing-s);
     font-size: 1.3em;
   }
 
