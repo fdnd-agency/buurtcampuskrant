@@ -17,7 +17,7 @@
 <style>
   section {
     margin: 0;
-    padding: var(--s) var(--m);
+    padding: var(--spacing-s) var(--spacing-m);
     color: var(--color-white);
     height: fit-content;
     width: auto;

@@ -23,12 +23,12 @@
   --district-heading: 10rem;
 
   /* SPACING */
-  --xs: 8px;
-  --s: 16px;
-  --m: 24px;
-  --l: 32px;
-  --xl: 48px;
-  --xxl: 80px;
+  --spacing-xs: 0.5em;
+  --spacing-s: 1em;
+  --spacing-m: 1.5em;
+  --spacing-l: 2em;
+  --spacing-xl: 3em;
+  --spacing-xxl: 5em;
 }
 
 

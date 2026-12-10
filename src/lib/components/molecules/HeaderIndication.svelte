@@ -20,19 +20,19 @@
     width: fit-content;
     height: fit-content;
     p {
-      margin: var(--xs) 0;
+      margin: var(--spacing-xs) 0;
       font-size: clamp(var(--font-size-normal), 2vw, var(--font-size-large));
       font-style: normal;
     }
     span {
       font-size: clamp(1.25rem, 4vw, var(--district-heading));
       font-weight: bold;
-      margin: var(--xs) 0;
+      margin: var(--spacing-xs) 0;
       font-weight: 900;
       letter-spacing: -1.5px;
     }
     .backto-articles {
-      padding: 0 0 var(--xs) 0;
+      padding: 0 0 var(--spacing-xs) 0;
       overflow: hidden;
       color: var(--color-white);
       font-weight: bold;
@@ -44,8 +44,8 @@
       &::after {
         content: "";
         position: absolute;
-        left: var(--s);
-        right: var(--s);
+        left: var(--spacing-s);
+        right: var(--spacing-s);
         bottom: -2px;
         height: 5px;
         background-color: var(--color-white);

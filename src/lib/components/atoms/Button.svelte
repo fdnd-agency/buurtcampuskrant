@@ -20,7 +20,7 @@
     color: var(--color-white); /* normal: white text */
     font-weight: bolder;
     border: 1px solid var(--color-white);
-    padding: var(--xs) var(--s);
+    padding: var(--spacing-xs) var(--spacing-s);
     transition:
       background 0.2s,
       color 0.2s;

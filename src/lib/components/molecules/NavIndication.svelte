@@ -24,13 +24,13 @@
     display: flex;
     flex-wrap: wrap;               /* pills move to the next line if there's no room */
     align-items: center;
-    gap: var(--s);
+    gap: var(--spacing-s);
     width: fit-content;
     height: fit-content;
-    margin-top: var(--s);          /* space between header and nav when stacked */
+    margin-top: var(--spacing-s);          /* space between header and nav when stacked */
 
     img {
-      margin: var(--xs) 0;
+      margin: var(--spacing-xs) 0;
       width: clamp(80px, 20vw, 150px);
       height: auto;
     }
