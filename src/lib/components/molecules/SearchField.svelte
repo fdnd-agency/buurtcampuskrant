@@ -1,5 +1,5 @@
 <script>
-  import SearchIcon from '$lib/components/atoms/Search.svelte';
+  import SearchIcon from '$lib/components/atoms/SearchIcon.svelte';
 </script>
 
 <search class="search pill">

@@ -1,7 +1,7 @@
 <script>
   import Logo from '$lib/components/atoms/Logo.svelte';
-  import MainNav from '$lib/components/molecules/Main.svelte';
-  import LanguageSwitcher from '$lib/components/molecules/Language.svelte';
+  import MainNav from '$lib/components/molecules/MainNav.svelte';
+  import LanguageSwitcher from '$lib/components/molecules/LanguageSwitcher.svelte';
 </script>
 
 <header class="site-header">

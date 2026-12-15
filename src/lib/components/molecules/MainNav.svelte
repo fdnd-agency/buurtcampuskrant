@@ -2,7 +2,7 @@
   import { page } from '$app/state';
   import { afterNavigate } from '$app/navigation';
   import { DISTRICTS } from '$lib/districts';
-  import NavLink from '$lib/components/atoms/Link.svelte';
+  import NavLink from '$lib/components/atoms/NavLink.svelte';
   import SearchField from '$lib/components/molecules/SearchField.svelte';
 
   let nav;
