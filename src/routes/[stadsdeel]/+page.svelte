@@ -1,11 +1,10 @@
-
 <script>
   let { data } = $props();
 </script>
 
 <h1>{data.district.name}</h1>
 
-<a href="/">back to home</a>
+<a href="/">Terug naar homepagina</a>
 
 {#each data.stories as story}
   <div>
