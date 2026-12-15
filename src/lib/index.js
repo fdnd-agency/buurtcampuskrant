@@ -4,6 +4,7 @@ export { default as Moestuin } from './assets/moestuin.svg';
 
 // ATOMS
 export { default as Button } from './components/atoms/Button.svelte';
+export { default as Arrow } from './components/atoms/ArrowIcon.svelte';
 
 // MOLECULES
 export { default as HeaderIndication } from './components/molecules/HeaderIndication.svelte';

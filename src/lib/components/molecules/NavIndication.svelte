@@ -24,9 +24,7 @@
     gap: var(--spacing-s);
     width: fit-content;
     height: fit-content;
-    margin-top: var(
-      --spacing-s
-    ); /* space between header and nav when stacked */
+    margin-top: var(--spacing-s); /* space between header and nav when stacked */
 
     img {
       margin: var(--spacing-xs) 0;
