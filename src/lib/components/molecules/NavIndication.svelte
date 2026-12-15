@@ -6,13 +6,17 @@
   let { name, slug } = $props();
 </script>
 
+<svelte:head>
+  <link rel="preload" as="image" href={Moestuin} fetchpriority="high" />
+</svelte:head>
+
 <div class="district-navigation">
   <!-- Navigation links to the other districts. -->
   <nav class="district-menu" aria-label="Andere stadsdelen">
     {#each DISTRICTS as district}
       <Button href="/{district.slug}" text={district.name} classes="btn-pill"></Button>
     {/each}
-    <img src={Moestuin} width="150" height="150" alt="moestuin tekening" />
+    <img src={Moestuin} width="150" height="150" alt="moestuin tekening" fetchpriority="high" />
   </nav>
 </div>
 
