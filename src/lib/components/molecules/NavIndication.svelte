@@ -8,7 +8,7 @@
 
 <div class="district-navigation">
   <!-- Navigation links to the other districts. -->
-  <nav class="district-menu" aria-label="andere-stadsdelen">
+  <nav class="district-menu" aria-label="Andere stadsdelen">
     {#each DISTRICTS as district}
       <Button href="/{district.slug}" text={district.name} classes="btn-pill"></Button>
     {/each}
