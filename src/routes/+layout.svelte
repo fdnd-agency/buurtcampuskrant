@@ -1,5 +1,5 @@
 <script>
-  // import global from '$lib/assets/global.css';
+  import '$lib/assets/global.css';
   let { children } = $props();
 </script>
 
