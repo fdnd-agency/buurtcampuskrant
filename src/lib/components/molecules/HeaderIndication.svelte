@@ -1,5 +1,6 @@
 <script>
   import { Button, Arrow } from "$lib";
+  
   let { name, slug } = $props();
 </script>
 

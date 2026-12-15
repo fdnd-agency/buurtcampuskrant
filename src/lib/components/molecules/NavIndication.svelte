@@ -1,14 +1,9 @@
 <script>
-  import { Moestuin } from "$lib";
+  import { Moestuin, Button } from "$lib";
   import { DISTRICTS } from "$lib/districts";
-  import { Button } from "$lib";
 
   let { name, slug } = $props();
 </script>
-
-<!-- <svelte:head>
-  <link rel="preload" as="image" href={Moestuin} fetchpriority="high" />
-</svelte:head> -->
 
 <div class="district-navigation">
   <!-- Navigation links to the other districts. -->
