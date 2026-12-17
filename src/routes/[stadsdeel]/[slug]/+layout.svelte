@@ -1,16 +1,7 @@
 <script>
   import { page } from "$app/state";
-  import { StadsdeelIndication } from "$lib";
-  import { DISTRICTS } from "$lib/districts";
 
-  // Find the current district using the story slug.
-  const district = $derived(
-    DISTRICTS.find(
-      (d) => d.slug === page.data.story?.district
-    )
-  );
+  let { children } = $props();
 </script>
 
-{#if district}
-  <StadsdeelIndication {district} />
-{/if}
+{@render children()}
