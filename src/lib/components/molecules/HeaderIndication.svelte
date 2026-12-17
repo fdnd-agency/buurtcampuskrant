@@ -27,7 +27,6 @@
 
     h2 {
       margin: 0;
-      font-family: 'ArialBold', Futura, "Century Gothic", sans-serif;
     }
 
     .intro {

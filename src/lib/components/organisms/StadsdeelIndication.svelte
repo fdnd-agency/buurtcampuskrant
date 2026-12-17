@@ -21,7 +21,7 @@
     color: var(--color-white);
     height: fit-content;
     width: auto;
-    font-family: 'Arial', Futura, "Century Gothic", sans-serif;
+    font-family: Futura, "Century Gothic", sans-serif;
 
     @media (min-width: 768px) {
         display: flex;

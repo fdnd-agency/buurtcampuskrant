@@ -24,7 +24,6 @@
     border: 1px solid var(--color-white);
     padding: var(--spacing-xs) var(--spacing-s);
     transition:
-      ease-in
       background 0.2s,
       color 0.2s;
 
