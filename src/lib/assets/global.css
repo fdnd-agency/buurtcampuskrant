@@ -37,42 +37,42 @@
 /* **  FONTS  ** */
 /* ************* */
 @font-face {
-    font-family: "Arial Bold";
-    src:  url("Arial-BoldMT.ttf"),
-          url("Arial-BoldMT.woff2") ;
-    font-weight: 700;
-    font-stretch: 100%;
+  font-family: 'ArialBold';
+  src: url("/src/lib/assets/fonts/Arial-BoldMT.ttf"),
+    url("/src/lib/assets/fonts/Arial-BoldMT.woff2");
+  font-weight: 700;
+  font-stretch: 100%;
 }
 
 @font-face {
-    font-family: "Arial";
-    src:  url("Arial.ttf"),
-          url("Arial.woff2");
-    font-weight: 400;
-    font-stretch: 100%;
+  font-family: 'Arial';
+  src: url("/src/lib/assets/fonts/Arial.ttf"),
+    url("/src/lib/assets/fonts/Arial.woff2");
+  font-weight: 400;
+  font-stretch: 100%;
 }
 
 @font-face {
-    font-family: "BuurtCampus Arial Bold";
-    src:  url("BuurtCampusArial-Bold.ttf"),
-          url("BuurtCampusArial-Bold.woff"),
-          url("BuurtCampusArial-Bold.woff2");
-    font-weight: 700;
-    font-stretch: 100%;
+  font-family: 'BuurtCampusArialBold';
+  src: url("/src/lib/assets/fonts/BuurtCampusArial-Bold.ttf"),
+    url("/src/lib/assets/fonts/BuurtCampusArial-Bold.woff"),
+    url("/src/lib/assets/fonts/BuurtCampusArial-Bold.woff2");
+  font-weight: 700;
+  font-stretch: 100%;
 }
 
 @font-face {
-    font-family: "OpenDyslexicAlta Bold";
-    src:  url("OpenDyslexicAlta-Bold.otf");
-    font-weight: 700;
-    font-stretch: 100%;
+  font-family: 'OpenDyslexicAltaBold';
+  src: url("/src/lib/assets/fonts/OpenDyslexicAlta-Bold.otf");
+  font-weight: 700;
+  font-stretch: 100%;
 }
 
 @font-face {
-    font-family: "OpenDyslexicAlta";
-    src:  url("OpenDyslexicAlta-Regular.otf");
-    font-weight: 400;
-    font-stretch: 100%;
+  font-family: 'OpenDyslexicAlta';
+  src: url("/src/lib/assets/fonts/OpenDyslexicAlta-Regular.otf");
+  font-weight: 400;
+  font-stretch: 100%;
 }
 
 
