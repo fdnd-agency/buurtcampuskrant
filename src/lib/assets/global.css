@@ -33,6 +33,48 @@
   --spacing-xxl: 5em;
 }
 
+/* ************* */
+/* **  FONTS  ** */
+/* ************* */
+@font-face {
+    font-family: "Arial Bold";
+    src:  url("Arial-BoldMT.ttf"),
+          url("Arial-BoldMT.woff2") ;
+    font-weight: 700;
+    font-stretch: 100%;
+}
+
+@font-face {
+    font-family: "Arial";
+    src:  url("Arial.ttf"),
+          url("Arial.woff2");
+    font-weight: 400;
+    font-stretch: 100%;
+}
+
+@font-face {
+    font-family: "BuurtCampus Arial Bold";
+    src:  url("BuurtCampusArial-Bold.ttf"),
+          url("BuurtCampusArial-Bold.woff"),
+          url("BuurtCampusArial-Bold.woff2");
+    font-weight: 700;
+    font-stretch: 100%;
+}
+
+@font-face {
+    font-family: "OpenDyslexicAlta Bold";
+    src:  url("OpenDyslexicAlta-Bold.otf");
+    font-weight: 700;
+    font-stretch: 100%;
+}
+
+@font-face {
+    font-family: "OpenDyslexicAlta";
+    src:  url("OpenDyslexicAlta-Regular.otf");
+    font-weight: 400;
+    font-stretch: 100%;
+}
+
 
 body {
   margin: 0;
