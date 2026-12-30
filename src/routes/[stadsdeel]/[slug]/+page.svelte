@@ -1,5 +1,5 @@
 <script>
-  import { StadsdeelIndication } from "$lib";
+  import { StadsdeelIndication, BreadCrumb } from "$lib";
   import { DISTRICTS } from "$lib/districts";
 
   let { data } = $props();
@@ -13,6 +13,7 @@
 {#if district}
   <StadsdeelIndication {district} />
 {/if}
+<BreadCrumb name="Stories" slug="stories" title={data.story.title} />
 
 <h1>{data.story.title}</h1>
 <p>{data.story.intro}</p>
