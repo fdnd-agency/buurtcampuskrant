@@ -1,13 +1,20 @@
 <script>
   import { Button } from "$lib";
+  import { DISTRICTS } from "$lib/districts";
 
-  let { name, slug, title } = $props();
+  let { slug, title } = $props();
+
+  // Find the district that matches the slug, so the breadcrumb
+  // can show its name and colour from DISTRICTS.
+  let district = $derived(DISTRICTS.find((item) => item.slug === slug));
 </script>
 
 <nav aria-label="Breadcrumb"> <!-- "Pagina Positie" als aria label naam?-->
   <ol>
-    <li><Button href="/" text="Home" classes="btn-bread-crumb" /></li>
-    <li><Button href="/{slug}" text={name} classes="btn-bread-crumb" /></li>
+    <li><Button href="/" text="Home" classes="btn-bread-crumb home" /></li>
+    <li style="--district-colour: {district.colour}">
+      <Button href="/{slug}" text={district.name} classes="btn-bread-crumb district" />
+    </li>
     <li aria-current="page">{title}</li>
   </ol>
 </nav>
@@ -32,6 +39,18 @@
     li + li::before { 
       content: "/"; 
       margin-right: 0.5rem;
+    }
+
+    li :global(.home) {
+      color: var(--color-navy);
+    }
+
+    li :global(.district) {
+      color: var(--district-colour);
+    }
+
+    li:nth-of-type(3) {
+      color: var(--color-navy);
     }
   }
 </style>
