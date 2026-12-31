@@ -12,6 +12,10 @@
   --color-white: hsl(0, 0%, 100%);
   --color-sand: hsl(var(--hue-orange), 55%, 90%);
 
+  --color-navy-dark: hsl(var(--hue-navy), 32%, 22%);
+  --color-navy-light: hsl(var(--hue-navy), 32%, 45%);
+  /* --color-navy-light: hsl(var(--hue-navy), 32%, 60%); */
+
   /* FONT SIZES */
   --font-size-h1: 3.815rem;
   --font-size-h2: 3.052rem;

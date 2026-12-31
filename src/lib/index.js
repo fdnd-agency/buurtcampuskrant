@@ -9,6 +9,7 @@ export { default as Arrow } from './components/atoms/ArrowIcon.svelte';
 // MOLECULES
 export { default as HeaderIndication } from './components/molecules/HeaderIndication.svelte';
 export { default as NavIndication } from './components/molecules/NavIndication.svelte';
+export { default as BreadCrumb } from './components/molecules/BreadCrumb.svelte';
 
 // ORGANISMS
 export { default as StadsdeelIndication } from './components/organisms/StadsdeelIndication.svelte';

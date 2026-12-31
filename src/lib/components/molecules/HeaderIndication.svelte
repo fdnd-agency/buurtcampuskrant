@@ -10,7 +10,6 @@
     <span class="district-name">{name}</span>
   </h2>
   <Button href="/{slug}" text="Alle verhalen uit {name}" classes="btn-b2-articles">
-    <!-- <img src={BlackArrow} alt="" width="24" height="24" /> -->
     <Arrow class="article-arrow"/>
   </Button>
 </div>
