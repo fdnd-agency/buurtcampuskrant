@@ -9,7 +9,7 @@
   let district = $derived(DISTRICTS.find((item) => item.slug === slug));
 </script>
 
-<nav aria-label="Breadcrumb" > <!-- "Pagina Positie" als aria label naam?-->
+<nav aria-label="Pagina Positie">
   <ol>
     <li><Button href="/" text="Home" classes="btn-bread-crumb home" /></li>
     <li style="--district-colour: {district.colour}">
@@ -47,6 +47,7 @@
 
     li + li::before { 
       content: "/"; 
+      content: "/" / ""; /* empty alternative text: not read aloud */
       margin-right: 0.5rem;
       color: var(--color-navy-light);
     }
