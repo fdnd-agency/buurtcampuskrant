@@ -9,7 +9,7 @@
   let district = $derived(DISTRICTS.find((item) => item.slug === slug));
 </script>
 
-<nav aria-label="Breadcrumb"> <!-- "Pagina Positie" als aria label naam?-->
+<nav aria-label="Breadcrumb" > <!-- "Pagina Positie" als aria label naam?-->
   <ol>
     <li><Button href="/" text="Home" classes="btn-bread-crumb home" /></li>
     <li style="--district-colour: {district.colour}">
@@ -40,7 +40,7 @@
     }
 
     li[aria-current="page"] {
-      min-width: 0; /* allows this item to shrink */
+      min-width: 0; /* allows the BreadCrumb to shrink */
       overflow: hidden;
       text-overflow: ellipsis;
     }
@@ -63,7 +63,5 @@
     li:nth-of-type(3) {
       color: var(--color-navy-dark);
     }
-
-
   }
 </style>

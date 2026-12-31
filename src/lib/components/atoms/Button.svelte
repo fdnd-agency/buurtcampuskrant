@@ -39,14 +39,14 @@
   }
 
   .btn-b2-articles {
-  position: relative; /* the underline is positioned relative to this */
-  display: inline-flex;
-  align-items: center;
-  gap: var(--spacing-xs);
-  padding: 0 0 var(--spacing-xs) 0; /* leaves room for the line at the bottom */
-  color: var(--color-white);
-  font-weight: bold;
-  font-size: clamp(var(--font-size-small), 2vw, var(--font-size-normal));
+    position: relative; /* the underline is positioned relative to this */
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: 0 0 var(--spacing-xs) 0; /* leaves room for the line at the bottom */
+    color: var(--color-white);
+    font-weight: bold;
+    font-size: clamp(var(--font-size-small), 2vw, var(--font-size-normal));
 
     /* Animate the underline from left to right. */
     &::after {
@@ -71,6 +71,39 @@
       outline: 3px solid var(--color-orange);
       outline-offset: 3px;
       border-radius: 24px;
+    }
+  }
+
+  .btn-bread-crumb {
+    position: relative;
+    display: inline-block;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background-color: currentColor; /* same colour as the text */
+      transform: scaleX(0);
+      transform-origin: left; /* underline from the left */
+    }
+
+    &:hover::after,
+    &:focus-visible::after {
+      transform: scaleX(1);
+    }
+
+    &:focus-visible {
+      outline: 3px solid var(--color-orange);
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      &::after {
+        transition: transform 300ms ease-in-out;
+      }
     }
   }
 </style>
