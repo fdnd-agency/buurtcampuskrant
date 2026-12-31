@@ -31,6 +31,7 @@
     ol {
       display: flex;
       flex-direction: row;
+      align-items: center;
       gap: 0.5rem;
       list-style: none;
       padding: 0;
@@ -39,10 +40,12 @@
     li + li::before { 
       content: "/"; 
       margin-right: 0.5rem;
+      color: var(--color-navy-light);
     }
 
     li :global(.home) {
       color: var(--color-navy);
+      font-family: 'Arial', "Century Gothic", sans-serif;
     }
 
     li :global(.district) {
@@ -50,7 +53,7 @@
     }
 
     li:nth-of-type(3) {
-      color: var(--color-navy);
+      color: var(--color-navy-dark);
     }
   }
 </style>
