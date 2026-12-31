@@ -13,7 +13,7 @@
 {#if district}
   <StadsdeelIndication {district} />
 {/if}
-<BreadCrumb name="Stories" slug="stories" title={data.story.title} />
+<BreadCrumb slug={data.story.district} title={data.story.title} colour={district.colour} />
 
 <h1>{data.story.title}</h1>
 <p>{data.story.intro}</p>
