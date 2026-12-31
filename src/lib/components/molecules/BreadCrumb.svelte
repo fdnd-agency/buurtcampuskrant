@@ -21,20 +21,28 @@
 
 <style> 
   nav {
-    width: max-content;
     height: fit-content;
     padding: var(--spacing-s) var(--spacing-m);
     font-family: 'ArialBold', "Century Gothic", sans-serif;
     font-size: var(--font-size-p);
-    font-weight: 700;
 
     ol {
       display: flex;
       flex-direction: row;
-      align-items: center;
+      align-items: baseline;
       gap: 0.5rem;
       list-style: none;
       padding: 0;
+    }
+
+    li {
+      white-space: nowrap;
+    }
+
+    li[aria-current="page"] {
+      min-width: 0; /* allows this item to shrink */
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     li + li::before { 
@@ -55,5 +63,7 @@
     li:nth-of-type(3) {
       color: var(--color-navy-dark);
     }
+
+
   }
 </style>
